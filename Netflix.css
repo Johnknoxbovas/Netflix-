@@ -1,0 +1,111 @@
+body {
+    background: rgba(20, 20, 20, 0.7);
+
+}
+body {
+    background-image: linear-gradient(rgba(71, 64, 64, 0.5), rgba(85, 83, 83, 0.5)), url("https://raw.githubusercontent.com/thatanjan/netflix-clone-yt/youtube/media//banner.jpg");
+  background-blend-mode: multiply; 
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 1000px;
+    font-family: Arial, sans-serif;
+}
+.center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: azure;
+    font-size: 100%;
+}
+.main.text {
+    font-size: 2.5rem;
+}
+.main.text h2 {
+    font-size: 4rem;
+    font-weight: bold;
+}
+.t{
+    font-size: large;
+}
+.u{
+    border-radius: 2px;
+    outline: 0.2px solid white;
+    margin-right: 10px;
+}
+.subscribe-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  max-width: 800px;
+  margin: 50px auto;
+}
+.subscribe-box input {
+  flex: 1;
+  padding: 18px 20px;
+  font-size: 18px;
+  color: #fff;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 5px;
+  outline: none;
+}
+.subscribe-box input::placeholder {
+  color: #ccc;
+}
+.subscribe-box button {
+  background: #e50914; /* Netflix red */
+  color: #fff;
+  border: none;
+  padding: 18px 30px;
+  font-size: 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.subscribe-box button:hover {
+  background: #f40612;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  position: absolute;
+  width: 100%;
+  top: 0;
+}
+.logo {
+  color: #e50914;
+  font-size: 40px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+
+.signin-btn {
+  background: #e50914;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.signin-btn:hover {
+  background: #f40612;
+}
+.netflix-logo {
+  color: #e50914;
+  font-size: 25px;
+  font-family: 'Arial Black', sans-serif;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
